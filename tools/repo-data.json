@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "repos": {
     "nosograph": {
       "stars": 1,
       "forks": 1,
       "license": "Apache-2.0",
       "language": "Python",
-      "lastCommit": "2026-11-02",
-      "pushedAt": "2026-11-27",
+      "lastCommit": "2026-12-01",
+      "pushedAt": "2026-12-01",
       "defaultBranch": "master"
     },
     "agent-ready": {
@@ -15,8 +15,8 @@
       "forks": 0,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "lastCommit": "2026-11-20",
-      "pushedAt": "2026-11-30",
+      "lastCommit": "2026-12-01",
+      "pushedAt": "2026-12-01",
       "defaultBranch": "main"
     },
     "short-squeeze-screener-internship": {
@@ -38,32 +38,32 @@
   "languages": [
     {
       "name": "Python",
-      "bytes": 57766423,
+      "bytes": 58284605,
       "pct": null
     },
     {
       "name": "TypeScript",
-      "bytes": 1908757,
+      "bytes": 1942165,
       "pct": null
     },
     {
       "name": "JavaScript",
-      "bytes": 666425,
+      "bytes": 697217,
       "pct": null
     },
     {
       "name": "HTML",
-      "bytes": 379869,
+      "bytes": 406974,
       "pct": null
     },
     {
       "name": "CSS",
-      "bytes": 229935,
+      "bytes": 249921,
       "pct": null
     },
     {
       "name": "Makefile",
-      "bytes": 41094,
+      "bytes": 41831,
       "pct": null
     },
     {
@@ -73,17 +73,12 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 5359,
-      "pct": null
-    },
-    {
-      "name": "status",
-      "bytes": "0404",
+      "bytes": 5565,
       "pct": null
     },
     {
       "name": "Shell",
-      "bytes": 211,
+      "bytes": 1396,
       "pct": null
     },
     {
@@ -95,13 +90,24 @@
       "name": "documentation_url",
       "bytes": "0https://docs.github.com/rest/repos/repos#list-repository-languages",
       "pct": null
+    },
+    {
+      "name": "status",
+      "bytes": "0404",
+      "pct": null
     }
   ],
   "activity": {
     "byDay": {
-      "2026-11-02": 1,
-      "2026-10-31": 2,
+      "2026-12-01": 11,
+      "2026-11-30": 7,
+      "2026-11-04": 2,
+      "2026-11-03": 21,
+      "2026-11-02": 15,
+      "2026-11-01": 4,
+      "2026-10-31": 26,
       "2026-10-05": 4,
+      "2026-09-29": 15,
       "2026-09-28": 6,
       "2026-09-14": 10,
       "2026-09-13": 30,
@@ -147,6 +153,6 @@
       "2026-07-31": 1,
       "2026-07-27": 34
     },
-    "total": 474
+    "total": 572
   }
 }
