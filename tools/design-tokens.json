@@ -102,16 +102,16 @@
       "metrics": [["10", "CLI commands"], ["5", "adapters"], ["0", "LLM calls"]],
       "accent": "blue"
     },
-    "market-trading-platform": {
-      "name": "Market Trading Platform",
-      "repo": "market-trading-platform",
-      "url": "https://github.com/AdamEddahmouni/market-trading-platform",
-      "docs": "https://github.com/AdamEddahmouni/market-trading-platform/blob/main/docs/MONOREPO_WORKFLOW.md",
-      "tagline": "Monorepo workspace with a verification guard",
-      "desc": "Integrated trading platform with governed snapshots, a lineage ledger, and a guard on main.",
-      "badge": { "left": "workspace", "right": "guarded" },
-      "meta": ["Python", "TypeScript", "PowerShell", "MATLAB"],
-      "metrics": [["1", "guard CLI"], ["4", "guard checks"], ["∞", "lineage ledger"]],
+    "integrated-market-platform": {
+      "name": "Integrated Market Platform",
+      "repo": "Integrated-Market-Platform",
+      "url": "https://github.com/AdamEddahmouni/Integrated-Market-Platform",
+      "docs": "https://github.com/AdamEddahmouni/Integrated-Market-Platform/blob/main/docs/README.md",
+      "tagline": "Market research workstation with evidence-checked decisions",
+      "desc": "Local research workstation: screening, order flow and short-squeeze research feeding evidence-checked decisions and simulated execution.",
+      "badge": { "left": "research", "right": "paper only" },
+      "meta": ["Python", "TypeScript", "React"],
+      "metrics": [["4", "signal states"], ["1", "decision gate"], ["0", "API keys for demo"]],
       "accent": "violet"
     },
     "short-squeeze-screener-internship": {

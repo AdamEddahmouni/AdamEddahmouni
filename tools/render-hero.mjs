@@ -18,21 +18,21 @@ const PAD = 37
 const ORDER = [
   'nosograph',
   'agent-ready',
-  'market-trading-platform',
+  'integrated-market-platform',
   'short-squeeze-screener-internship',
 ]
 
 const SHORT = {
   nosograph: 'NosoGraph',
   'agent-ready': 'Agent-Ready',
-  'market-trading-platform': 'Market Platform',
+  'integrated-market-platform': 'Market Platform',
   'short-squeeze-screener-internship': 'Squeeze Screener',
 }
 
 const DOMAIN = {
   nosograph: 'biomedical',
   'agent-ready': 'ai tooling',
-  'market-trading-platform': 'market systems',
+  'integrated-market-platform': 'market systems',
   'short-squeeze-screener-internship': 'quant research',
 }
 

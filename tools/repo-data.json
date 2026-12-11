@@ -27,6 +27,15 @@
       "lastCommit": "2026-09-05",
       "pushedAt": "2026-11-29",
       "defaultBranch": "main"
+    },
+    "integrated-market-platform": {
+      "stars": 0,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "lastCommit": "2026-11-30",
+      "pushedAt": "2026-11-30",
+      "defaultBranch": "main"
     }
   },
   "account": {
