@@ -19,7 +19,7 @@ import { bracketFrame, connector, connectorDown } from './lib/marks.mjs'
 const data = JSON.parse(readFileSync(join(ROOT, 'data', 'projects.json'), 'utf8'))
 const { stages } = data.evidence
 
-const DESKTOP = { w: 1200, h: 430, pad: 44 }
+const DESKTOP = { w: 1200, h: 310, pad: 44 }
 // Phone plate height is computed from the stage text, see renderMobile.
 const MOBILE = { w: 480, pad: 26 }
 
@@ -30,8 +30,8 @@ function stageChips(a, sc, cx, y) {
     ['inconclusive', sc.evidence.inconclusive],
     ['unasserted', sc.evidence.unknown],
   ]
-  const gap = 10
-  const w = 64
+  const gap = 6
+  const w = 30
   const total = states.length * w + (states.length - 1) * gap
   states.forEach(([, color], i) => {
     const x = cx - total / 2 + i * (w + gap)
@@ -63,7 +63,7 @@ async function renderDesktop(scheme) {
   const n = stages.length
   const span = w - pad * 2
   const colW = span / n
-  const lineY = 196
+  const lineY = 136
   a.node(`<line x1="${pad + colW / 2}" y1="${lineY}" x2="${w - pad - colW / 2}" y2="${lineY}" stroke="${sc.borderStrong}" stroke-width="1" opacity=".8"/>`)
 
   stages.forEach((stage, i) => {
@@ -71,21 +71,21 @@ async function renderDesktop(scheme) {
     const accent = i === 4 ? sc.brand.copper : sc.brand.teal
 
     a.node(`<g class="fade d${Math.min(i + 2, 8)}">`)
-    a.node(label(cx, 150, stage.label, { size: 9.6, tracking: 1.6, fill: sc.text, anchor: 'middle' }))
+    a.node(label(cx, 98, stage.label, { size: 11, tracking: 1.6, fill: sc.text, anchor: 'middle' }))
 
-    a.node(`<circle cx="${cx}" cy="${lineY}" r="17" fill="${sc.surface}" stroke="${accent}" stroke-width="1"/>`)
-    a.node(text(cx, lineY + 3.6, String(i + 1).padStart(2, '0'), {
-      family: 'mono', size: 9, weight: 500, fill: accent, anchor: 'middle', tracking: 0.8,
+    a.node(`<circle cx="${cx}" cy="${lineY}" r="19" fill="${sc.surface}" stroke="${accent}" stroke-width="1"/>`)
+    a.node(text(cx, lineY + 3.8, String(i + 1).padStart(2, '0'), {
+      family: 'mono', size: 10, weight: 500, fill: accent, anchor: 'middle', tracking: 0.8,
     }))
 
-    const lines = wrapText(stage.detail, colW - 26, { size: 10.5, ratio: 0.52, maxLines: 4 })
+    const lines = wrapText(stage.detail, colW - 16, { size: 13, ratio: 0.52, maxLines: 4 })
     lines.forEach((line, k) => {
-      a.node(text(cx, 232 + k * 15, line, {
-        family: 'sans', size: 10.5, weight: 400, fill: sc.textMuted, anchor: 'middle',
+      a.node(text(cx, 180 + k * 17, line, {
+        family: 'sans', size: 13, weight: 400, fill: sc.textMuted, anchor: 'middle',
       }))
     })
 
-    if (stage.label === 'EVIDENCE STATE') stageChips(a, sc, cx, 232 + lines.length * 15 + 10)
+    if (stage.label === 'EVIDENCE STATE') stageChips(a, sc, cx, 180 + (lines.length - 1) * 17 + 14)
     a.node(`</g>`)
 
     if (i < n - 1) {
@@ -94,15 +94,15 @@ async function renderDesktop(scheme) {
   })
 
   // the point of the chain, stated once
-  a.node(rule(pad, h - 66, w - pad, h - 66, sc.border, 0.8))
-  a.node(text(pad, h - 38, 'Evidence records support claims; they are not automatic proof.', {
-    family: 'sans', size: 12, weight: 400, fill: sc.textMuted,
+  a.node(rule(pad, h - 58, w - pad, h - 58, sc.border, 0.8))
+  a.node(text(pad, h - 30, 'Evidence records support claims; they are not automatic proof.', {
+    family: 'sans', size: 13, weight: 400, fill: sc.textMuted,
   }))
-  a.node(text(w - pad, h - 38, 'SOURCE · SNAPSHOT · STATE', {
+  a.node(text(w - pad, h - 30, 'SOURCE · SNAPSHOT · STATE', {
     family: 'mono', size: 8.6, weight: 500, tracking: 1.8, fill: sc.textFaint, anchor: 'end',
   }))
 
-  a.node(bracketFrame(w - pad - 34, h - 30, 34, 20, sc.borderStrong, { len: 7, opacity: 0.45 }))
+  a.node(bracketFrame(w - pad - 34, h - 24, 34, 16, sc.borderStrong, { len: 7, opacity: 0.45 }))
   a.node(grain(sc, w, h))
   a.node(`</g>`)
   await a.commit()

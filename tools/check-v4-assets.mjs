@@ -19,7 +19,9 @@ const refs = [...new Set([...readme.matchAll(/\.\/assets\/[\w./-]+\.webp/g)].map
 
 // The first three cards are cropped from the approved featured-* plates by
 // tools/build-v4-cards.mjs. The Integrated Market Platform card has no source
-// plate: tools/build-imp-card.py draws it in the same frame and type.
+// plate: tools/build-imp-card.py draws it in the same frame and type. On
+// desktop the README shows wide banners built from those cards by
+// tools/build-v5-banners.py; phones keep the mobile cards.
 const PROJECTS = ['nosograph', 'agent-ready', 'short-squeeze-screener', 'integrated-market-platform']
 const BUTTONS = ['linkedin', 'projects', 'research', 'contact']
 
@@ -33,6 +35,7 @@ const expectedSize = (ref) => {
     return ref.includes('-mobile-') ? [840, 520] : [1120, 290]
   }
   if (ref.includes('/presentation/gallery/')) {
+    if (ref.includes('-wide-')) return [1600, 440]
     return ref.includes('-mobile-') ? [676, 646] : [628, 640]
   }
   if (ref.includes('/presentation/buttons/')) return [440, 112]
@@ -99,7 +102,7 @@ const required = [
   ...['desktop', 'mobile'].flatMap((layout) =>
     ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/hero/hero-${layout}-${scheme}.webp`)),
   ...PROJECTS.flatMap((project) =>
-    ['desktop', 'mobile'].flatMap((layout) =>
+    ['wide', 'mobile'].flatMap((layout) =>
       ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/gallery/${project}-${layout}-${scheme}.webp`))),
   ...BUTTONS.flatMap((button) =>
     ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/buttons/${button}-${scheme}.webp`)),
@@ -117,10 +120,14 @@ if (refs.length !== expectedRefCount) {
   problems++
 }
 
-// Approved source plates. These are not served, but the card crops cannot be
-// reproduced without them.
-const plates = ['desktop', 'mobile'].flatMap((layout) =>
-  ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/gallery/featured-${layout}-${scheme}.webp`))
+// Approved source plates and the desktop cards. These are not served, but the
+// card crops and the wide banners cannot be reproduced without them.
+const plates = [
+  ...['desktop', 'mobile'].flatMap((layout) =>
+    ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/gallery/featured-${layout}-${scheme}.webp`)),
+  ...PROJECTS.flatMap((project) =>
+    ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/gallery/${project}-desktop-${scheme}.webp`)),
+]
 for (const plate of plates) {
   const file = resolve(ROOT, plate)
   if (!existsSync(file) || !webpSize(readFileSync(file))) {

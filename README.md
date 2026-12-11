@@ -13,10 +13,10 @@
 I'm Adam, a Mechanical Engineering student at Penn State (class of 2029). I build open-source research software, developer tooling, and market-data systems that show their evidence instead of asserting it. I'm open to internships and research collaborations.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adameddahmouni/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/linkedin-light.webp"><img src="./assets/studio-v4/presentation/buttons/linkedin-dark.webp" width="145" alt="Connect on LinkedIn"></picture></a>
-  <a href="#selected-work"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/projects-light.webp"><img src="./assets/studio-v4/presentation/buttons/projects-dark.webp" width="145" alt="Explore selected projects"></picture></a>
-  <a href="https://adameddahmouni.github.io/nosograph/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/research-light.webp"><img src="./assets/studio-v4/presentation/buttons/research-dark.webp" width="145" alt="Read NosoGraph research documentation"></picture></a>
-  <a href="mailto:adameddahmouni@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/contact-light.webp"><img src="./assets/studio-v4/presentation/buttons/contact-dark.webp" width="145" alt="Contact Adam by email"></picture></a>
+  <a href="https://www.linkedin.com/in/adameddahmouni/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/linkedin-light.webp"><img src="./assets/studio-v4/presentation/buttons/linkedin-dark.webp" width="160" alt="Connect on LinkedIn"></picture></a>
+  <a href="#selected-work"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/projects-light.webp"><img src="./assets/studio-v4/presentation/buttons/projects-dark.webp" width="160" alt="Explore selected projects"></picture></a>
+  <a href="https://adameddahmouni.github.io/nosograph/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/research-light.webp"><img src="./assets/studio-v4/presentation/buttons/research-dark.webp" width="160" alt="Read NosoGraph research documentation"></picture></a>
+  <a href="mailto:adameddahmouni@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/contact-light.webp"><img src="./assets/studio-v4/presentation/buttons/contact-dark.webp" width="160" alt="Contact Adam by email"></picture></a>
 </p>
 
 ## What I build
@@ -32,8 +32,8 @@ I'm Adam, a Mechanical Engineering student at Penn State (class of 2029). I buil
     <picture>
       <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/studio-v4/presentation/gallery/nosograph-mobile-dark.webp">
       <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/nosograph-mobile-light.webp">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/nosograph-desktop-light.webp">
-      <img width="480" src="./assets/studio-v4/presentation/gallery/nosograph-desktop-dark.webp" alt="NosoGraph project card: disease records feeding typed claims and four distinct evidence states. Conceptual artwork, not a product screenshot.">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/nosograph-wide-light.webp">
+      <img width="100%" src="./assets/studio-v4/presentation/gallery/nosograph-wide-dark.webp" alt="NosoGraph project card: disease records feeding typed claims and four distinct evidence states. Conceptual artwork, not a product screenshot.">
     </picture>
   </a>
 </p>
@@ -48,8 +48,8 @@ Links disease records from MONDO, HPO, PubMed, ClinicalTrials.gov, Open Targets,
     <picture>
       <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/studio-v4/presentation/gallery/agent-ready-mobile-dark.webp">
       <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/agent-ready-mobile-light.webp">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/agent-ready-desktop-light.webp">
-      <img width="480" src="./assets/studio-v4/presentation/gallery/agent-ready-desktop-dark.webp" alt="Agent-Ready project card: one contract branching into verified instruction adapters for five coding agents. Conceptual artwork, not a product screenshot.">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/agent-ready-wide-light.webp">
+      <img width="100%" src="./assets/studio-v4/presentation/gallery/agent-ready-wide-dark.webp" alt="Agent-Ready project card: one contract branching into verified instruction adapters for five coding agents. Conceptual artwork, not a product screenshot.">
     </picture>
   </a>
 </p>
@@ -64,8 +64,8 @@ A `package.json` for AI coding agents: one schema-validated `agent-ready.yaml` d
     <picture>
       <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/studio-v4/presentation/gallery/short-squeeze-screener-mobile-dark.webp">
       <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/short-squeeze-screener-mobile-light.webp">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/short-squeeze-screener-desktop-light.webp">
-      <img width="480" src="./assets/studio-v4/presentation/gallery/short-squeeze-screener-desktop-dark.webp" alt="Short Squeeze Screener project card: a bar series across a threshold line, highlighting one candidate reading. Conceptual artwork, not a product screenshot.">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/short-squeeze-screener-wide-light.webp">
+      <img width="100%" src="./assets/studio-v4/presentation/gallery/short-squeeze-screener-wide-dark.webp" alt="Short Squeeze Screener project card: a bar series across a threshold line, highlighting one candidate reading. Conceptual artwork, not a product screenshot.">
     </picture>
   </a>
 </p>
@@ -80,8 +80,8 @@ Ranks possible short-squeeze candidates from structured market data, with data-q
     <picture>
       <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/studio-v4/presentation/gallery/integrated-market-platform-mobile-dark.webp">
       <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/integrated-market-platform-mobile-light.webp">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/integrated-market-platform-desktop-light.webp">
-      <img width="480" src="./assets/studio-v4/presentation/gallery/integrated-market-platform-desktop-dark.webp" alt="Integrated Market Platform project card: price candles and a checked evidence path over market terrain. Conceptual artwork, not a product screenshot.">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/integrated-market-platform-wide-light.webp">
+      <img width="100%" src="./assets/studio-v4/presentation/gallery/integrated-market-platform-wide-dark.webp" alt="Integrated Market Platform project card: price candles and a checked evidence path over market terrain. Conceptual artwork, not a product screenshot.">
     </picture>
   </a>
 </p>
