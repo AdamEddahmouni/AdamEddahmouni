@@ -90,10 +90,10 @@ for (const [i, picture] of pictureBlocks.entries()) {
     if (!media.some((m) => m.includes('max-width') && m.includes('prefers-color-scheme: light'))) {
       fail(`picture ${i + 1}: no mobile light source`); brokenPicture++
     }
-    // The fallback <img> is the desktop dark artwork on the project cards, so
-    // it satisfies the dark desktop variant without a duplicate <source>.
+    // The fallback <img> is the desktop dark artwork on the project banners,
+    // so it satisfies the dark desktop variant without a duplicate <source>.
     if (!media.some((m) => !m.includes('max-width') && m.includes('prefers-color-scheme: dark')) &&
-        !/-desktop-dark\.webp$/.test(fallbackSrc)) {
+        !/-(?:desktop|wide)-dark\.webp$/.test(fallbackSrc)) {
       fail(`picture ${i + 1}: no desktop dark source`); brokenPicture++
     }
     if (!media.some((m) => !m.includes('max-width') && m.includes('prefers-color-scheme: light'))) {
@@ -107,8 +107,8 @@ for (const [i, picture] of pictureBlocks.entries()) {
     if (!/presentation\/buttons\/[a-z]+-dark\.webp/.test(fallbackSrc)) {
       fail(`picture ${i + 1}: button fallback is not the dark artwork`); brokenPicture++
     }
-    if (!/\bwidth="145"/.test(img[0])) {
-      fail(`picture ${i + 1}: button width drifted from 145`); brokenPicture++
+    if (!/\bwidth="160"/.test(img[0])) {
+      fail(`picture ${i + 1}: button width drifted from 160`); brokenPicture++
     }
   } else {
     fail(`picture ${i + 1}: neither responsive plate nor themed button`)
@@ -125,10 +125,11 @@ const PROJECT_LINKS = {
   nosograph: 'https://github.com/AdamEddahmouni/nosograph',
   'agent-ready': 'https://github.com/AdamEddahmouni/agent-ready',
   'short-squeeze-screener': 'https://github.com/AdamEddahmouni/short-squeeze-screener-internship',
+  'integrated-market-platform': 'https://github.com/AdamEddahmouni/Integrated-Market-Platform',
 }
 const cardIds = new Set()
 for (const picture of pictureBlocks) {
-  const match = picture.markup.match(/gallery\/([a-z-]+)-desktop-dark\.webp/)
+  const match = picture.markup.match(/gallery\/([a-z-]+?)-wide-dark\.webp/)
   if (!match) continue
   const id = match[1]
   cardIds.add(id)
@@ -136,7 +137,7 @@ for (const picture of pictureBlocks) {
   if (!href) fail(`project card ${id} is not inside a link`)
   else if (href !== PROJECT_LINKS[id]) fail(`project card ${id} links to ${href}`)
   const img = picture.markup.match(/<img[^>]*>/)?.[0] ?? ''
-  if (!/\bwidth="480"/.test(img)) fail(`project card ${id} width drifted from 480`)
+  if (!/\bwidth="100%"/.test(img)) fail(`project banner ${id} is not full width`)
 }
 for (const id of Object.keys(PROJECT_LINKS)) {
   if (!cardIds.has(id)) fail(`no independently linked card for ${id}`)
@@ -201,6 +202,7 @@ const forbidden = [
   ['SalvageSyndicate', 'unverified project from the reference mockup'],
   ['Cedar', 'unverified business project'],
   ['market-trading-platform', 'private repository, must not be linked publicly'],
+  ['glance-desktop', 'the decorative At-a-glance plate was replaced with text'],
 ]
 let bad = 0
 for (const [needle, why] of forbidden) {
@@ -211,13 +213,15 @@ if (!bad) pass('no unverified sample data, private links or badge services')
 // 7. structure ---------------------------------------------------------------
 console.log('\nstructure')
 const h2 = [...readme.matchAll(/^##\s+(.*)$/gm)].map((m) => m[1])
-const h3 = [...readme.matchAll(/^###\s+(.*)$/gm)].map((m) => m[1])
+// Each featured project is a linked card whose artwork carries its title, so
+// projects are counted by their cards rather than by repeated h3 headings.
+const cards = [...new Set([...readme.matchAll(/gallery\/([a-z-]+?)-(?:desktop|wide)-dark\.webp/g)].map((m) => m[1]))]
 if (h2.length < 6) fail(`only ${h2.length} h2 sections; expected a complete profile`)
 else pass(`${h2.length} sections: ${h2.join(' · ')}`)
 if (!h2.includes('What I build')) fail('missing the "What I build" section')
 if (!h2.includes('Selected work')) fail('missing the "Selected work" section')
-if (h3.length < 3) fail(`only ${h3.length} featured projects`)
-else pass(`${h3.length} featured projects`)
+if (cards.length < 4) fail(`only ${cards.length} featured projects`)
+else pass(`${cards.length} featured projects: ${cards.join(' · ')}`)
 const email = readme.match(/mailto:([^)"\s]+)/)
 if (!email) fail('no contact email')
 else pass(`contact email present (${email[1].replace(/(.).*(@.*)/, '$1…$2')})`)
