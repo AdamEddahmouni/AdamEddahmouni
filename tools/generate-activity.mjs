@@ -130,7 +130,7 @@ async function render(scheme, layout) {
   a.node(label(pad, mobile ? 148 : 166, 'PUBLIC COMMITS', {
     size: mobile ? 17 : 13, tracking: mobile ? 1.2 : 1.8, fill: sc.textMuted,
   }))
-  a.node(label(pad, mobile ? 168 : 184, 'THREE FEATURED REPOSITORIES', {
+  a.node(label(pad, mobile ? 168 : 184, 'FOUR FEATURED REPOSITORIES', {
     size: mobile ? 12 : 10.5, tracking: mobile ? 0.8 : 1.1, fill: sc.textFaint,
   }))
 

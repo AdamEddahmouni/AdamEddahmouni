@@ -1,23 +1,23 @@
 {
-  "generated": "2026-11-08",
+  "generated": "2026-12-09",
   "count": 24,
-  "totalBytes": 774042,
+  "totalBytes": 774038,
   "files": [
     {
       "path": "assets/activity/activity-desktop-dark.svg",
-      "bytes": 33828
-    },
-    {
-      "path": "assets/activity/activity-desktop-light.svg",
       "bytes": 33827
     },
     {
+      "path": "assets/activity/activity-desktop-light.svg",
+      "bytes": 33826
+    },
+    {
       "path": "assets/activity/activity-mobile-dark.svg",
-      "bytes": 33568
+      "bytes": 33567
     },
     {
       "path": "assets/activity/activity-mobile-light.svg",
-      "bytes": 33567
+      "bytes": 33566
     },
     {
       "path": "assets/evidence/pipeline-desktop-dark.svg",

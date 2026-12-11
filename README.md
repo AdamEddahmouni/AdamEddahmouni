@@ -44,9 +44,9 @@ I build open-source research software, developer tooling, and market-data system
   </a>
 </p>
 
-Biomedical knowledge connected to its underlying evidence, with source provenance, evidence direction, and explicit uncertainty. The public-alpha repository documents 25 pipeline adapters and a 2,445-test offline suite.
+Biomedical knowledge connected to its underlying evidence, with source provenance, evidence direction, and explicit uncertainty. The public-alpha repository documents 25 pipeline adapters and a 3,334-test offline suite.
 
-`Python` · `Research software` · `v0.2.1 public alpha`  
+`Python` · `Research software` · `v0.3.0 public alpha`  
 [Explore repository](https://github.com/AdamEddahmouni/nosograph) · [Documentation](https://adameddahmouni.github.io/nosograph/) · [Research DOI](https://doi.org/10.5281/zenodo.22055279)
 
 ### Agent-Ready
@@ -62,7 +62,7 @@ Biomedical knowledge connected to its underlying evidence, with source provenanc
   </a>
 </p>
 
-A deterministic repository contract for AI coding agents: one validated schema for allowed commands, protected paths, generated instructions, and verification evidence. The project documents 11 CLI commands and 557 tests.
+A deterministic repository contract for AI coding agents: one validated schema for allowed commands, protected paths, generated instructions, and verification evidence. The project documents 15 CLI commands and 1,162 automated tests.
 
 `TypeScript` · `Developer tooling` · `5 agent adapters`  
 [Explore repository](https://github.com/AdamEddahmouni/agent-ready)
@@ -84,6 +84,13 @@ A read-only market-research screener for evaluating possible short-squeeze condi
 
 `Python 3.12` · `Quantitative research` · `FROZEN_DEMO`  
 [Explore repository](https://github.com/AdamEddahmouni/short-squeeze-screener-internship) · [Getting started](https://github.com/AdamEddahmouni/short-squeeze-screener-internship/blob/main/short-squeeze-core/docs/getting-started.md)
+
+### Integrated Market Platform
+
+A local market-research workstation that connects screening, order-flow analysis, and short-squeeze research to evidence-checked decisions and simulated execution. Every paper decision records its inputs, checks, and fill assumptions so it can be replayed.
+
+`Python` · `TypeScript` · `Simulated execution only`  
+[Explore repository](https://github.com/AdamEddahmouni/Integrated-Market-Platform) · [Website](https://adameddahmouni.github.io/Integrated-Market-Platform/)
 
 ## Engineering evidence
 
@@ -126,7 +133,7 @@ The work is inspectable in the repositories: [NosoGraph's evidence model](https:
   <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/activity/activity-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity/activity-desktop-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/activity/activity-desktop-light.svg">
-  <img width="100%" src="./assets/activity/activity-desktop-dark.svg" alt="Dated public commit activity across the three featured repositories, represented by a generated teal calendar.">
+  <img width="100%" src="./assets/activity/activity-desktop-dark.svg" alt="Dated public commit activity across the four featured repositories, represented by a generated teal calendar.">
 </picture>
 
 ## Contact
@@ -135,4 +142,4 @@ I'm a Penn State student, open to internships, research collaborations, and conv
 
 **[Email](mailto:adameddahmouni@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adameddahmouni/)** · **[GitHub](https://github.com/AdamEddahmouni)** · **[Research documentation](https://adameddahmouni.github.io/nosograph/)**
 
-<sub>Featured artwork is conceptual illustration, not product screenshots or actual market/medical data; the NosoGraph capture is the exception and is labelled as a real interface. NosoGraph is research software, not medical advice. The screener does not provide investment advice or execute trades. Historical numerical figures are attributed to the respective project repositories.</sub>
+<sub>Featured artwork is conceptual illustration, not product screenshots or actual market/medical data; the NosoGraph capture is the exception and is labelled as a real interface. NosoGraph is research software, not medical advice. The screener and Integrated Market Platform do not provide investment advice or execute real trades. Historical numerical figures are attributed to the respective project repositories.</sub>
