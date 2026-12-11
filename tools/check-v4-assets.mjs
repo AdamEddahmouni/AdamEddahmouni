@@ -17,7 +17,10 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const readme = readFileSync(resolve(ROOT, 'README.md'), 'utf8')
 const refs = [...new Set([...readme.matchAll(/\.\/assets\/[\w./-]+\.webp/g)].map((m) => m[0].slice(2)))].sort()
 
-const PROJECTS = ['nosograph', 'agent-ready', 'short-squeeze-screener']
+// The first three cards are cropped from the approved featured-* plates by
+// tools/build-v4-cards.mjs. The Integrated Market Platform card has no source
+// plate: tools/build-imp-card.py draws it in the same frame and type.
+const PROJECTS = ['nosograph', 'agent-ready', 'short-squeeze-screener', 'integrated-market-platform']
 const BUTTONS = ['linkedin', 'projects', 'research', 'contact']
 
 // Exact artboard sizes: a variant that silently changed shape would distort on
@@ -95,8 +98,6 @@ for (const ref of refs) {
 const required = [
   ...['desktop', 'mobile'].flatMap((layout) =>
     ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/hero/hero-${layout}-${scheme}.webp`)),
-  ...['desktop', 'mobile'].flatMap((layout) =>
-    ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/glance/glance-${layout}-${scheme}.webp`)),
   ...PROJECTS.flatMap((project) =>
     ['desktop', 'mobile'].flatMap((layout) =>
       ['dark', 'light'].map((scheme) => `assets/studio-v4/presentation/gallery/${project}-${layout}-${scheme}.webp`))),

@@ -125,6 +125,7 @@ const PROJECT_LINKS = {
   nosograph: 'https://github.com/AdamEddahmouni/nosograph',
   'agent-ready': 'https://github.com/AdamEddahmouni/agent-ready',
   'short-squeeze-screener': 'https://github.com/AdamEddahmouni/short-squeeze-screener-internship',
+  'integrated-market-platform': 'https://github.com/AdamEddahmouni/Integrated-Market-Platform',
 }
 const cardIds = new Set()
 for (const picture of pictureBlocks) {
@@ -201,6 +202,7 @@ const forbidden = [
   ['SalvageSyndicate', 'unverified project from the reference mockup'],
   ['Cedar', 'unverified business project'],
   ['market-trading-platform', 'private repository, must not be linked publicly'],
+  ['glance-desktop', 'the decorative At-a-glance plate was replaced with text'],
 ]
 let bad = 0
 for (const [needle, why] of forbidden) {
@@ -216,7 +218,7 @@ if (h2.length < 6) fail(`only ${h2.length} h2 sections; expected a complete prof
 else pass(`${h2.length} sections: ${h2.join(' · ')}`)
 if (!h2.includes('What I build')) fail('missing the "What I build" section')
 if (!h2.includes('Selected work')) fail('missing the "Selected work" section')
-if (h3.length < 3) fail(`only ${h3.length} featured projects`)
+if (h3.length < 4) fail(`only ${h3.length} featured projects`)
 else pass(`${h3.length} featured projects`)
 const email = readme.match(/mailto:([^)"\s]+)/)
 if (!email) fail('no contact email')

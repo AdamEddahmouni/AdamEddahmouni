@@ -10,7 +10,7 @@
 
 </div>
 
-I build open-source research software, developer tooling, and market-data systems — systems that show their evidence instead of asserting it.
+I'm Adam, a Mechanical Engineering student at Penn State (class of 2029). I build open-source research software, developer tooling, and market-data systems that show their evidence instead of asserting it. I'm open to internships and research collaborations.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/adameddahmouni/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/buttons/linkedin-light.webp"><img src="./assets/studio-v4/presentation/buttons/linkedin-dark.webp" width="145" alt="Connect on LinkedIn"></picture></a>
@@ -21,13 +21,9 @@ I build open-source research software, developer tooling, and market-data system
 
 ## What I build
 
-<picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/studio-v4/presentation/glance/glance-mobile-dark.webp">
-  <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/glance/glance-mobile-light.webp">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-v4/presentation/glance/glance-desktop-dark.webp">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/glance/glance-desktop-light.webp">
-  <img width="100%" src="./assets/studio-v4/presentation/glance/glance-desktop-dark.webp" alt="Four focus areas: engineering, AI systems, research, and products.">
-</picture>
+- **Research software:** biomedical evidence graphs that keep every claim tied to its source, direction, and uncertainty.
+- **Developer tooling:** deterministic contracts that tell AI coding agents what they may run, touch, and must verify.
+- **Market-data systems:** read-only screeners and paper-only workstations whose decisions can be replayed and checked.
 
 ## Selected work
 
@@ -44,7 +40,7 @@ I build open-source research software, developer tooling, and market-data system
   </a>
 </p>
 
-Biomedical knowledge connected to its underlying evidence, with source provenance, evidence direction, and explicit uncertainty. The public-alpha repository documents 25 pipeline adapters and a 3,334-test offline suite.
+Connects disease records from MONDO, HPO, PubMed, ClinicalTrials.gov, Open Targets, and GWAS sources to typed claims, and keeps each claim's evidence direction (supports, contradicts, or inconclusive) and source. Missing data stays `unknown` instead of being filled in. The public alpha documents 25 pipeline adapters and a 3,334-test offline suite.
 
 `Python` · `Research software` · `v0.3.0 public alpha`  
 [Explore repository](https://github.com/AdamEddahmouni/nosograph) · [Documentation](https://adameddahmouni.github.io/nosograph/) · [Research DOI](https://doi.org/10.5281/zenodo.22055279)
@@ -62,7 +58,7 @@ Biomedical knowledge connected to its underlying evidence, with source provenanc
   </a>
 </p>
 
-A deterministic repository contract for AI coding agents: one validated schema for allowed commands, protected paths, generated instructions, and verification evidence. The project documents 15 CLI commands and 1,162 automated tests.
+A `package.json` for AI coding agents. One schema-validated `agent-ready.yaml` declares allowed commands and protected paths, then generates AGENTS.md, CLAUDE.md, `.cursorrules`, and Copilot and Gemini instructions from it. The project documents 15 CLI commands and 1,162 automated tests.
 
 `TypeScript` · `Developer tooling` · `5 agent adapters`  
 [Explore repository](https://github.com/AdamEddahmouni/agent-ready)
@@ -80,14 +76,25 @@ A deterministic repository contract for AI coding agents: one validated schema f
   </a>
 </p>
 
-A read-only market-research screener for evaluating possible short-squeeze conditions using structured data and repeatable demo runs. It does not place orders or claim predictive accuracy.
+Ranks possible short-squeeze candidates from structured market data, with data-quality checks on every run. It runs locally and read-only, and a frozen demo mode makes runs repeatable. It does not place orders or claim predictive accuracy.
 
 `Python 3.12` · `Quantitative research` · `FROZEN_DEMO`  
 [Explore repository](https://github.com/AdamEddahmouni/short-squeeze-screener-internship) · [Getting started](https://github.com/AdamEddahmouni/short-squeeze-screener-internship/blob/main/short-squeeze-core/docs/getting-started.md)
 
 ### Integrated Market Platform
 
-A local market-research workstation that connects screening, order-flow analysis, and short-squeeze research to evidence-checked decisions and simulated execution. Every paper decision records its inputs, checks, and fill assumptions so it can be replayed.
+<p align="center">
+  <a href="https://github.com/AdamEddahmouni/Integrated-Market-Platform">
+    <picture>
+      <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/studio-v4/presentation/gallery/integrated-market-platform-mobile-dark.webp">
+      <source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/integrated-market-platform-mobile-light.webp">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/studio-v4/presentation/gallery/integrated-market-platform-desktop-light.webp">
+      <img width="480" src="./assets/studio-v4/presentation/gallery/integrated-market-platform-desktop-dark.webp" alt="Integrated Market Platform project card: price candles and a checked evidence path over market terrain. Conceptual artwork, not a product screenshot.">
+    </picture>
+  </a>
+</p>
+
+A local research workstation that connects screening, order-flow analysis, and short-squeeze research to evidence-checked decisions and simulated execution. Every paper decision records its inputs, checks, and fill assumptions so it can be replayed.
 
 `Python` · `TypeScript` · `Simulated execution only`  
 [Explore repository](https://github.com/AdamEddahmouni/Integrated-Market-Platform) · [Website](https://adameddahmouni.github.io/Integrated-Market-Platform/)
@@ -119,12 +126,11 @@ NosoGraph's research pipeline preserves the chain from source records to validat
 
 The work is inspectable in the repositories: [NosoGraph's evidence model](https://github.com/AdamEddahmouni/nosograph/blob/master/docs/architecture/evidence-model.md), [Agent-Ready's CLI reference](https://github.com/AdamEddahmouni/agent-ready/blob/main/docs/specification/cli-reference.md) and [recorded adapter outputs](https://github.com/AdamEddahmouni/agent-ready/tree/main/compatibility/adapter-output/v2), and the [screener's CLI documentation](https://github.com/AdamEddahmouni/short-squeeze-screener-internship/blob/main/short-squeeze-core/docs/CLI.md).
 
-## Capabilities
+## Skills and stack
 
-**Engineering** — Python · TypeScript · JavaScript · Node.js · FastAPI · Docker · GitHub Actions  
-**AI and agent systems** — agent contracts · schema validation · deterministic tooling · evaluation workflows  
-**Research and data** — biomedical evidence modelling · ontology integration · provenance · quantitative screening  
-**Products and delivery** — full-stack software · developer experience · interfaces · test automation
+**Languages and frameworks:** Python · TypeScript · JavaScript · React · Next.js · Node.js · FastAPI  
+**Data and infrastructure:** MongoDB · Supabase · Redis · Docker · GitHub Actions · Git  
+**Practices:** schema validation · provenance tracking · deterministic tooling · offline test suites
 
 ## GitHub activity
 
@@ -138,8 +144,8 @@ The work is inspectable in the repositories: [NosoGraph's evidence model](https:
 
 ## Contact
 
-I'm a Penn State student, open to internships, research collaborations, and conversations about engineering software, agent tooling, or market-data systems.
+I'm happy to talk about internships, research collaborations, engineering software, agent tooling, or market-data systems.
 
 **[Email](mailto:adameddahmouni@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adameddahmouni/)** · **[GitHub](https://github.com/AdamEddahmouni)** · **[Research documentation](https://adameddahmouni.github.io/nosograph/)**
 
-<sub>Featured artwork is conceptual illustration, not product screenshots or actual market/medical data; the NosoGraph capture is the exception and is labelled as a real interface. NosoGraph is research software, not medical advice. The screener and Integrated Market Platform do not provide investment advice or execute real trades. Historical numerical figures are attributed to the respective project repositories.</sub>
+<sub>Project artwork is conceptual illustration, not screenshots or real market or medical data; the Evidence Explorer capture is a real interface. NosoGraph is research software, not medical advice. The screener and Integrated Market Platform give no investment advice and place no real trades.</sub>
