@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero/hero-light.svg">
-  <img width="100%" alt="Adam Eddahmouni: four projects. NosoGraph for biomedical disease evidence, Agent-Ready for coding-agent repository contracts, a private trading-platform monorepo with a lineage guard, and a read-only short-squeeze research screener" src="./assets/hero/hero-dark.svg">
+  <img width="100%" alt="Adam Eddahmouni: four projects. NosoGraph for biomedical disease evidence, Agent-Ready for coding-agent repository contracts, Integrated Market Platform, a market research workstation with evidence-checked paper decisions, and a read-only short-squeeze research screener" src="./assets/hero/hero-dark.svg">
 </picture>
 
 [LinkedIn](https://www.linkedin.com/in/adameddahmouni/) · [Email](mailto:adameddahmouni@gmail.com) · [NosoGraph docs](https://adameddahmouni.github.io/nosograph/) · [Projects](#projects) · [Stack](#stack)
@@ -55,7 +55,7 @@ Every claim records whether evidence supports it, contradicts it, or is inconclu
 A `package.json` for AI coding agents.
 Write one schema-validated `agent-ready.yaml` with your commands, rules and checks, and it generates `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, Copilot and Gemini instructions from it.
 
-`TypeScript` · JSON Schema · 11-command CLI (v0.6.1) · no API keys, fully offline
+`TypeScript` · JSON Schema · 15-command CLI (v0.7.0) · no API keys, fully offline
 
 [Code](https://github.com/AdamEddahmouni/agent-ready)
 
@@ -65,19 +65,19 @@ Write one schema-validated `agent-ready.yaml` with your commands, rules and chec
 <td width="50%" valign="top">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/market-trading-platform-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/market-trading-platform-light.svg">
-  <img width="100%" alt="Market Trading Platform: branches feeding a protected main branch, then into a manifest and a lineage ledger" src="./assets/cards/market-trading-platform-dark.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/integrated-market-platform-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cards/integrated-market-platform-light.svg">
+  <img width="100%" alt="Integrated Market Platform: branches feeding a protected main branch, then into a manifest and a lineage ledger" src="./assets/cards/integrated-market-platform-dark.svg">
 </picture>
 
-### Market Trading Platform (private)
+### [Integrated Market Platform](https://github.com/AdamEddahmouni/Integrated-Market-Platform)
 
-A monorepo that unifies my trading tools, with a guard script that keeps every snapshot traceable back to the exact commits it came from.
-`main` is protected behind a required CI check.
+A local research workstation that connects market screening, order-flow analysis and short-squeeze research to evidence-checked decisions and simulated execution.
+Every Paper decision records its inputs, checks and fill assumptions so it can be replayed.
 
-`Python` · `TypeScript` · CI-gated `main` · commit lineage ledger
+`Python` · `TypeScript` · React UI · simulated execution only
 
-Private repository, not open source.
+[Code](https://github.com/AdamEddahmouni/Integrated-Market-Platform) · [Website](https://adameddahmouni.github.io/Integrated-Market-Platform/)
 
 </td>
 <td width="50%" valign="top">
@@ -114,4 +114,4 @@ Runs fully locally and read-only, with a frozen demo mode for reproducible runs.
 I'm always happy to talk about research software, developer tooling, or markets.
 Email me at **[adameddahmouni@gmail.com](mailto:adameddahmouni@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/adameddahmouni/)**.
 
-<sub>NosoGraph is research software, not medical advice. The screener places no trades and gives no investment advice.</sub>
+<sub>NosoGraph is research software, not medical advice. The screener and Integrated Market Platform place no real trades and give no investment advice.</sub>

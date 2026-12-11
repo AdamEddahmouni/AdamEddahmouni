@@ -85,7 +85,7 @@
       "docs": "https://adameddahmouni.github.io/nosograph/",
       "tagline": "Disease intelligence across biomedical sources",
       "desc": "Open-source research software connecting disease knowledge, evidence, and provenance.",
-      "badge": { "left": "v0.2.1", "right": "Public Alpha" },
+      "badge": { "left": "v0.3.0", "right": "Public Alpha" },
       "meta": ["Apache 2.0", "Python", "DOI 10.5281/zenodo.22055279"],
       "metrics": [["10,404", "modules"], ["25", "adapters"], ["2,445", "offline tests"]],
       "accent": "teal"
@@ -98,20 +98,20 @@
       "tagline": "A contract between repositories and coding agents",
       "desc": "Vendor-neutral specification and deterministic CLI. No API keys, no LLM calls, no network.",
       "badge": { "left": "agent-ready.yaml", "right": "5 adapters" },
-      "meta": ["TypeScript", "JSON Schema", "10 CLI commands"],
-      "metrics": [["10", "CLI commands"], ["5", "adapters"], ["0", "LLM calls"]],
+      "meta": ["TypeScript", "JSON Schema", "15 CLI commands"],
+      "metrics": [["15", "CLI commands"], ["5", "adapters"], ["0", "LLM calls"]],
       "accent": "blue"
     },
-    "market-trading-platform": {
-      "name": "Market Trading Platform",
-      "repo": "market-trading-platform",
-      "url": "https://github.com/AdamEddahmouni/market-trading-platform",
-      "docs": "https://github.com/AdamEddahmouni/market-trading-platform/blob/main/docs/MONOREPO_WORKFLOW.md",
-      "tagline": "Monorepo workspace with a verification guard",
-      "desc": "Integrated trading platform with governed snapshots, a lineage ledger, and a guard on main.",
-      "badge": { "left": "workspace", "right": "guarded" },
-      "meta": ["Python", "TypeScript", "PowerShell", "MATLAB"],
-      "metrics": [["1", "guard CLI"], ["4", "guard checks"], ["∞", "lineage ledger"]],
+    "integrated-market-platform": {
+      "name": "Integrated Market Platform",
+      "repo": "Integrated-Market-Platform",
+      "url": "https://github.com/AdamEddahmouni/Integrated-Market-Platform",
+      "docs": "https://github.com/AdamEddahmouni/Integrated-Market-Platform/blob/main/docs/README.md",
+      "tagline": "Market research workstation with evidence-checked decisions",
+      "desc": "Local research workstation: screening, order flow and short-squeeze research feeding evidence-checked decisions and simulated execution.",
+      "badge": { "left": "research", "right": "paper only" },
+      "meta": ["Python", "TypeScript", "React"],
+      "metrics": [["8", "offline examples"], ["1", "decision gate"], ["0", "API keys for demo"]],
       "accent": "violet"
     },
     "short-squeeze-screener-internship": {

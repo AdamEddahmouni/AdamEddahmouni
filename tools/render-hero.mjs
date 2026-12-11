@@ -18,21 +18,21 @@ const PAD = 37
 const ORDER = [
   'nosograph',
   'agent-ready',
-  'market-trading-platform',
+  'integrated-market-platform',
   'short-squeeze-screener-internship',
 ]
 
 const SHORT = {
   nosograph: 'NosoGraph',
   'agent-ready': 'Agent-Ready',
-  'market-trading-platform': 'Market Platform',
+  'integrated-market-platform': 'Market Platform',
   'short-squeeze-screener-internship': 'Squeeze Screener',
 }
 
 const DOMAIN = {
   nosograph: 'biomedical',
   'agent-ready': 'ai tooling',
-  'market-trading-platform': 'market systems',
+  'integrated-market-platform': 'market systems',
   'short-squeeze-screener-internship': 'quant research',
 }
 
@@ -44,8 +44,8 @@ async function render(scheme) {
     title: 'Adam Eddahmouni — systems index',
     desc:
       'Index of four open-source systems: NosoGraph for biomedical disease evidence, ' +
-      'Agent-Ready for coding-agent repository contracts, a monorepo workspace with a ' +
-      'lineage guard, and a read-only short-squeeze research screener.',
+      'Agent-Ready for coding-agent repository contracts, Integrated Market Platform for ' +
+      'evidence-checked paper decisions, and a read-only short-squeeze research screener.',
     defs: `
 <linearGradient id="meshA" x1="0" y1="0" x2="1" y2="1">
   <stop offset="0" stop-color="${sc.brand.blue}" stop-opacity="${scheme === 'dark' ? '.20' : '.13'}"/>

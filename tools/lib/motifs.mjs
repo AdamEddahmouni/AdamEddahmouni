@@ -198,7 +198,7 @@ export function contractAdapters(s, x, y, w, h, { compact = false } = {}) {
 }
 
 // ---------------------------------------------------------------------------
-// market-trading-platform - commit lineage and the guard
+// integrated-market-platform - commit lineage and the guard
 // ---------------------------------------------------------------------------
 
 /**
@@ -342,7 +342,7 @@ export function dataQuality(s, x, y, w, h, { compact = false } = {}) {
 export const MOTIFS = {
   nosograph: knowledgeGraph,
   'agent-ready': contractAdapters,
-  'market-trading-platform': commitLineage,
+  'integrated-market-platform': commitLineage,
   'short-squeeze-screener-internship': dataQuality,
 }
 
