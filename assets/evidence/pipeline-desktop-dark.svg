@@ -105,7 +105,6 @@
 <line x1="44" y1="270" x2="1156" y2="270" stroke="#22333D" stroke-width="1" opacity="0.8"/>
 <text x="44" y="298" style="font:400 13px ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" fill="#A8B7BE">Evidence records support claims; they are not automatic proof.</text>
 <text x="1156" y="298" style="font:500 8.6px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" text-anchor="end" letter-spacing="1.8">SOURCE · SNAPSHOT · STATE</text>
-<path d="M1122 311V304H1129 M1149 304H1156V311 M1156 313V320H1149 M1129 320H1122V313" fill="none" stroke="#344650" stroke-width="1" opacity="0.45"/>
 <rect width="1200" height="328" filter="url(#grainF)" opacity="0.035" style="mix-blend-mode:overlay"/>
 </g>
 </svg>

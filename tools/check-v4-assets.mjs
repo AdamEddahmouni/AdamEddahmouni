@@ -29,7 +29,7 @@ const BUTTONS = ['linkedin', 'projects', 'research', 'contact']
 // GitHub's content column even if the file still loaded.
 const expectedSize = (ref) => {
   if (ref.includes('/presentation/hero/')) {
-    return ref.includes('-mobile-') ? [1408, 1584] : [2592, 960]
+    return ref.includes('-mobile-') ? [1408, 1434] : [2592, 796]
   }
   if (ref.includes('/presentation/glance/')) {
     return ref.includes('-mobile-') ? [840, 520] : [1120, 290]

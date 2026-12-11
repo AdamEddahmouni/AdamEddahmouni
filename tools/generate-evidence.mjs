@@ -14,7 +14,7 @@ import {
   plateRect, plateClip,
 } from './lib/svg.mjs'
 import { asset } from './lib/asset.mjs'
-import { bracketFrame, connector, connectorDown } from './lib/marks.mjs'
+import { connector, connectorDown } from './lib/marks.mjs'
 
 const data = JSON.parse(readFileSync(join(ROOT, 'data', 'projects.json'), 'utf8'))
 const { stages } = data.evidence
@@ -102,7 +102,6 @@ async function renderDesktop(scheme) {
     family: 'mono', size: 8.6, weight: 500, tracking: 1.8, fill: sc.textFaint, anchor: 'end',
   }))
 
-  a.node(bracketFrame(w - pad - 34, h - 24, 34, 16, sc.borderStrong, { len: 7, opacity: 0.45 }))
   a.node(grain(sc, w, h))
   a.node(`</g>`)
   await a.commit()

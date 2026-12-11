@@ -40,7 +40,6 @@ I'm Adam, a Mechanical Engineering student at Penn State (class of 2029). I buil
 
 Links disease records from MONDO, HPO, PubMed, ClinicalTrials.gov, Open Targets, and GWAS to typed claims, keeping each claim's evidence direction and source. Missing data stays `unknown`. The public alpha has 25 pipeline adapters and a 3,334-test offline suite.
 
-`Python` · `Research software` · `v0.3.0 public alpha`  
 [Explore repository](https://github.com/AdamEddahmouni/nosograph) · [Documentation](https://adameddahmouni.github.io/nosograph/) · [Research DOI](https://doi.org/10.5281/zenodo.22055279)
 
 <p align="center">
@@ -56,7 +55,6 @@ Links disease records from MONDO, HPO, PubMed, ClinicalTrials.gov, Open Targets,
 
 A `package.json` for AI coding agents: one schema-validated `agent-ready.yaml` declares allowed commands and protected paths, then generates AGENTS.md, CLAUDE.md, `.cursorrules`, and Copilot and Gemini instructions. It documents 15 CLI commands and 1,162 automated tests.
 
-`TypeScript` · `Developer tooling` · `5 agent adapters`  
 [Explore repository](https://github.com/AdamEddahmouni/agent-ready)
 
 <p align="center">
@@ -72,7 +70,6 @@ A `package.json` for AI coding agents: one schema-validated `agent-ready.yaml` d
 
 Ranks possible short-squeeze candidates from structured market data, with data-quality checks on every run. It runs locally and read-only, repeats exactly in frozen demo mode, places no orders, and makes no claim of predictive accuracy.
 
-`Python 3.12` · `Quantitative research` · `FROZEN_DEMO`  
 [Explore repository](https://github.com/AdamEddahmouni/short-squeeze-screener-internship) · [Getting started](https://github.com/AdamEddahmouni/short-squeeze-screener-internship/blob/main/short-squeeze-core/docs/getting-started.md)
 
 <p align="center">
@@ -88,10 +85,9 @@ Ranks possible short-squeeze candidates from structured market data, with data-q
 
 A local research workstation linking screening, order-flow analysis, and short-squeeze research to evidence-checked, simulated paper decisions. Each decision records its inputs, checks, and fill assumptions so it can be replayed.
 
-`Python` · `TypeScript` · `Simulated execution only`  
 [Explore repository](https://github.com/AdamEddahmouni/Integrated-Market-Platform) · [Website](https://adameddahmouni.github.io/Integrated-Market-Platform/)
 
-## Engineering evidence
+## How NosoGraph tracks evidence
 
 NosoGraph keeps the chain from source records to validated claims, evidence direction, and source snapshots. Supporting, contradictory, inconclusive, and unasserted evidence stay distinct instead of collapsing into one verdict.
 
@@ -120,8 +116,8 @@ The work is inspectable in the repositories: [NosoGraph's evidence model](https:
 
 ## Skills and stack
 
-**Languages and frameworks:** Python · TypeScript · JavaScript · React · Next.js · Node.js · FastAPI  
-**Data and infrastructure:** MongoDB · Supabase · Redis · Docker · GitHub Actions · Git  
+**Languages and frameworks:** Python · TypeScript · JavaScript · React · Node.js · FastAPI  
+**Data and infrastructure:** MongoDB · Redis · Docker · GitHub Actions · Git  
 **Practices:** schema validation · provenance tracking · deterministic tooling · offline test suites
 
 ## GitHub activity
@@ -136,8 +132,6 @@ The work is inspectable in the repositories: [NosoGraph's evidence model](https:
 
 ## Contact
 
-I'm happy to talk about internships, research collaborations, engineering software, agent tooling, or market-data systems.
-
-**[Email](mailto:adameddahmouni@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/adameddahmouni/)** · **[GitHub](https://github.com/AdamEddahmouni)** · **[Research documentation](https://adameddahmouni.github.io/nosograph/)**
+For internships or research collaborations, [email me](mailto:adameddahmouni@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/adameddahmouni/).
 
 <sub>Project artwork is conceptual illustration, not screenshots or real market or medical data; the Evidence Explorer capture is a real interface. NosoGraph is research software, not medical advice. The screener and Integrated Market Platform give no investment advice and place no real trades.</sub>

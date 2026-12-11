@@ -76,7 +76,6 @@ const max = Math.max(1, ...counted.map((d) => d.count))
 // Supporting figures for the desktop plate, all derived from the same byDay
 // counts as the total so the stat lines can never drift from the grid.
 const activeDays = counted.filter((d) => d.count > 0)
-const busiest = activeDays.reduce((top, d) => (d.count > top.count ? d : top), activeDays[0])
 let streak = 0
 let run = 0
 for (const d of counted) {
@@ -86,7 +85,6 @@ for (const d of counted) {
 const STATS = [
   ['ACTIVE DAYS', String(activeDays.length)],
   ['LONGEST STREAK', `${streak} DAYS`],
-  ['BUSIEST DAY', `${MONTHS[busiest.date.getUTCMonth()]} ${busiest.date.getUTCDate()} · ${busiest.count} COMMITS`],
 ]
 
 const level = (count) => {

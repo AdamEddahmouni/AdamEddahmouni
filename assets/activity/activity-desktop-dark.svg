@@ -49,13 +49,11 @@
 <text x="44" y="142" style="font:500 62px 'Playfair Display', Georgia, 'Times New Roman', serif" fill="#F5F1E8" letter-spacing="-1">687</text>
 <text x="44" y="166" style="font:500 13px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#A8B7BE" letter-spacing="1.8">PUBLIC COMMITS</text>
 <text x="44" y="184" style="font:500 10.5px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" letter-spacing="1.1">FOUR FEATURED REPOSITORIES</text>
-<line x1="44" y1="219" x2="393" y2="219" stroke="#22333D" stroke-width="1" opacity="0.85"/>
-<text x="44" y="245" style="font:500 10.5px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" letter-spacing="1.1">ACTIVE DAYS</text>
-<text x="393" y="245" style="font:500 12px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#A8B7BE" text-anchor="end" letter-spacing="1">57</text>
-<text x="44" y="271" style="font:500 10.5px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" letter-spacing="1.1">LONGEST STREAK</text>
-<text x="393" y="271" style="font:500 12px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#A8B7BE" text-anchor="end" letter-spacing="1">7 DAYS</text>
-<text x="44" y="297" style="font:500 10.5px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" letter-spacing="1.1">BUSIEST DAY</text>
-<text x="393" y="297" style="font:500 12px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#A8B7BE" text-anchor="end" letter-spacing="1">DEC 7 · 99 COMMITS</text>
+<line x1="44" y1="245" x2="393" y2="245" stroke="#22333D" stroke-width="1" opacity="0.85"/>
+<text x="44" y="271" style="font:500 10.5px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" letter-spacing="1.1">ACTIVE DAYS</text>
+<text x="393" y="271" style="font:500 12px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#A8B7BE" text-anchor="end" letter-spacing="1">57</text>
+<text x="44" y="297" style="font:500 10.5px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" letter-spacing="1.1">LONGEST STREAK</text>
+<text x="393" y="297" style="font:500 12px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#A8B7BE" text-anchor="end" letter-spacing="1">7 DAYS</text>
 <text x="1016" y="341" style="font:500 11px 'IBM Plex Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8C9DA6" text-anchor="end" letter-spacing="1">LESS</text>
 <rect x="1028" y="332" width="11" height="11" rx="2" fill="#16222B"/>
 <rect x="1046" y="332" width="11" height="11" rx="2" fill="#0E3B3A"/>

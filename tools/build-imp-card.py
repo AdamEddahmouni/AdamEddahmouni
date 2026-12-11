@@ -43,7 +43,7 @@ COPY = {
     'eyebrow': 'MARKET RESEARCH PLATFORM',
     'title': 'Integrated Market Platform',
     'subtitle': 'Evidence-checked paper decisions',
-    'chips': ['TypeScript', 'Paper-only'],
+    'chips': ['Python', 'TypeScript', 'Paper-only'],
 }
 
 SCHEMES = {
@@ -93,7 +93,7 @@ LAYOUTS = {
     },
     'mobile': {
         'size': (676, 646),
-        'art': (2, 0, 662, 336),
+        'art': (14, 0, 662, 336),
         'radius': 0,
         'clear': [(30, 355, 650, 384), (30, 412, 660, 490), (30, 494, 660, 526),
                   (28, 552, 660, 614), (612, 618, 640, 642)],
