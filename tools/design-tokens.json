@@ -85,7 +85,7 @@
       "docs": "https://adameddahmouni.github.io/nosograph/",
       "tagline": "Disease intelligence across biomedical sources",
       "desc": "Open-source research software connecting disease knowledge, evidence, and provenance.",
-      "badge": { "left": "v0.2.1", "right": "Public Alpha" },
+      "badge": { "left": "v0.3.0", "right": "Public Alpha" },
       "meta": ["Apache 2.0", "Python", "DOI 10.5281/zenodo.22055279"],
       "metrics": [["10,404", "modules"], ["25", "adapters"], ["2,445", "offline tests"]],
       "accent": "teal"
@@ -98,8 +98,8 @@
       "tagline": "A contract between repositories and coding agents",
       "desc": "Vendor-neutral specification and deterministic CLI. No API keys, no LLM calls, no network.",
       "badge": { "left": "agent-ready.yaml", "right": "5 adapters" },
-      "meta": ["TypeScript", "JSON Schema", "10 CLI commands"],
-      "metrics": [["10", "CLI commands"], ["5", "adapters"], ["0", "LLM calls"]],
+      "meta": ["TypeScript", "JSON Schema", "15 CLI commands"],
+      "metrics": [["15", "CLI commands"], ["5", "adapters"], ["0", "LLM calls"]],
       "accent": "blue"
     },
     "integrated-market-platform": {
@@ -111,7 +111,7 @@
       "desc": "Local research workstation: screening, order flow and short-squeeze research feeding evidence-checked decisions and simulated execution.",
       "badge": { "left": "research", "right": "paper only" },
       "meta": ["Python", "TypeScript", "React"],
-      "metrics": [["4", "signal states"], ["1", "decision gate"], ["0", "API keys for demo"]],
+      "metrics": [["8", "offline examples"], ["1", "decision gate"], ["0", "API keys for demo"]],
       "accent": "violet"
     },
     "short-squeeze-screener-internship": {

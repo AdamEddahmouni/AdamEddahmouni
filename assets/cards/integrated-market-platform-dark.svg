@@ -56,8 +56,8 @@
 <text x="441" y="219" style="font:500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#9aa7b4" text-anchor="middle">TypeScript</text>
 <rect x="482" y="206" width="43" height="19" rx="6" fill="#1c2430" stroke="#2a313c"/>
 <text x="503.5" y="219" style="font:500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#9aa7b4" text-anchor="middle">React</text>
-<text x="26" y="262" style="font:700 15px 'Space Grotesk', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-variant-numeric:tabular-nums" fill="#e6edf3">4</text>
-<text x="26" y="276" style="font:500 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0">signal states</text>
+<text x="26" y="262" style="font:700 15px 'Space Grotesk', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-variant-numeric:tabular-nums" fill="#e6edf3">8</text>
+<text x="26" y="276" style="font:500 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0">offline examples</text>
 <text x="126" y="262" style="font:700 15px 'Space Grotesk', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-variant-numeric:tabular-nums" fill="#e6edf3">1</text>
 <text x="126" y="276" style="font:500 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0">decision gate</text>
 <text x="226" y="262" style="font:700 15px 'Space Grotesk', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-variant-numeric:tabular-nums" fill="#e6edf3">0</text>
