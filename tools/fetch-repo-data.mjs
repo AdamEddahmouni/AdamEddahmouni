@@ -11,7 +11,10 @@ import { join } from 'node:path'
 import { ROOT, tokens } from './lib/svg.mjs'
 
 const OWNER = 'AdamEddahmouni'
-const REPOS = Object.keys(tokens.projects)
+// The V4 profile features these four repositories; tokens.projects is the legacy card list.
+const REPOS = tokens.projects
+  ? Object.keys(tokens.projects)
+  : ['nosograph', 'agent-ready', 'short-squeeze-screener-internship', 'Integrated-Market-Platform']
 const HEAD = {
   accept: 'application/vnd.github+json',
   'user-agent': 'profile-readme-assets',
