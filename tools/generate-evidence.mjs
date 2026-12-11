@@ -19,7 +19,7 @@ import { bracketFrame, connector, connectorDown } from './lib/marks.mjs'
 const data = JSON.parse(readFileSync(join(ROOT, 'data', 'projects.json'), 'utf8'))
 const { stages } = data.evidence
 
-const DESKTOP = { w: 1200, h: 310, pad: 44 }
+const DESKTOP = { w: 1200, h: 328, pad: 44 }
 // Phone plate height is computed from the stage text, see renderMobile.
 const MOBILE = { w: 480, pad: 26 }
 
