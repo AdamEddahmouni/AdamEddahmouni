@@ -73,6 +73,22 @@ const counted = days.filter((d) => d.count !== null)
 const total = counted.reduce((sum, d) => sum + d.count, 0)
 const max = Math.max(1, ...counted.map((d) => d.count))
 
+// Supporting figures for the desktop plate, all derived from the same byDay
+// counts as the total so the stat lines can never drift from the grid.
+const activeDays = counted.filter((d) => d.count > 0)
+const busiest = activeDays.reduce((top, d) => (d.count > top.count ? d : top), activeDays[0])
+let streak = 0
+let run = 0
+for (const d of counted) {
+  run = d.count > 0 ? run + 1 : 0
+  streak = Math.max(streak, run)
+}
+const STATS = [
+  ['ACTIVE DAYS', String(activeDays.length)],
+  ['LONGEST STREAK', `${streak} DAYS`],
+  ['BUSIEST DAY', `${busiest.count} · ${MONTHS[busiest.date.getUTCMonth()]} ${busiest.date.getUTCDate()}`],
+]
+
 const level = (count) => {
   if (count === null) return -1
   if (count === 0) return 0
@@ -166,6 +182,21 @@ async function render(scheme, layout) {
   a.node(label(pad, mobile ? 168 : 184, mobile ? RANGE : 'FOUR FEATURED REPOSITORIES', {
     size: mobile ? 12 : 10.5, tracking: mobile ? 0.8 : 1.1, fill: sc.textFaint,
   }))
+
+  // stat lines, desktop only: fills the column under the headline figure and
+  // ends on the grid's last row so both columns share a bottom edge.
+  if (!mobile) {
+    const colEnd = gridX - 48
+    const rowGap = 26
+    const lastRow = gridY + gridH - 4
+    const firstRow = lastRow - rowGap * (STATS.length - 1)
+    a.node(rule(pad, firstRow - 26, colEnd, firstRow - 26, sc.border, 0.85))
+    STATS.forEach(([name, value], i) => {
+      const y = firstRow + i * rowGap
+      a.node(label(pad, y, name, { size: 10.5, tracking: 1.1, fill: sc.textFaint }))
+      a.node(label(colEnd, y, value, { size: 12, tracking: 1, fill: sc.textMuted, anchor: 'end' }))
+    })
+  }
 
   // legend
   const step = mobile ? 17 : 18
