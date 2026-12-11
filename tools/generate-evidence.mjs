@@ -20,7 +20,7 @@ const data = JSON.parse(readFileSync(join(ROOT, 'data', 'projects.json'), 'utf8'
 const { stages } = data.evidence
 
 const DESKTOP = { w: 1200, h: 430, pad: 44 }
-const MOBILE = { w: 480, h: 820, pad: 26 }
+const MOBILE = { w: 480, h: 670, pad: 26 }
 
 function stageChips(a, sc, cx, y) {
   const states = [

@@ -70,12 +70,15 @@ async function render(scheme, layout) {
   const sc = schemeOf(scheme)
   const mobile = layout === 'mobile'
   const w = mobile ? 480 : 1200
-  const h = mobile ? 340 : 300
+  const h = mobile ? 520 : 300
   const pad = mobile ? 24 : 44
 
-  const cell = mobile ? 5 : 13
-  const gap = mobile ? 1.3 : 3.5
-  const gridW = WEEKS * (cell + gap)
+  // On the phone the year wraps into two half-year blocks so each day is a
+  // 12 px square instead of a 5 px speck at phone width.
+  const cell = mobile ? 12 : 13
+  const gap = mobile ? 3 : 3.5
+  const split = mobile ? Math.ceil(WEEKS / 2) : WEEKS
+  const gridW = split * (cell + gap)
 
   const a = asset({
     w, h, scheme,
@@ -86,7 +89,7 @@ async function render(scheme, layout) {
       'Each square is one day; teal intensity indicates more commits. Public repositories only.',
     defs:
       plateClip('actPlate', w, h) +
-      `<rect id="acell" width="${cell}" height="${cell}" rx="${mobile ? 1.4 : 2.4}"/>`,
+      `<rect id="acell" width="${cell}" height="${cell}" rx="2.4"/>`,
   })
 
   a.node(plateRect(w, h, sc.surface, sc.border))
@@ -94,7 +97,7 @@ async function render(scheme, layout) {
 
   // On the phone plate the full title and the capture date together exceed
   // the plate width at a legible size, so the eyebrow shortens and the
-  // twelve-month period stays in the alt text and the Markdown caption.
+  // twelve-month period is labelled on the two half-year blocks instead.
   a.node(label(pad, mobile ? 34 : 36, mobile ? 'GITHUB ACTIVITY' : 'GITHUB ACTIVITY / LAST 12 MONTHS', {
     size: mobile ? 16 : 12, tracking: mobile ? 1.4 : 1.9, fill: sc.textFaint,
   }))
@@ -104,7 +107,19 @@ async function render(scheme, layout) {
   a.node(rule(pad, mobile ? 50 : 52, w - pad, mobile ? 50 : 52, sc.border, 0.85))
 
   const gridX = mobile ? pad : w - pad - gridW
-  const gridY = mobile ? 194 : 112
+  const blockY = mobile ? [222, 368] : [112]
+  const MONTHS = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
+  const fmt = (d) => `${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`
+
+  if (mobile) {
+    for (let b = 0; b < 2; b++) {
+      const first = days[b * split * 7]
+      const last = [...days.slice(b * split * 7, (b + 1) * split * 7)].reverse().find((d) => d.count !== null)
+      a.node(label(pad, blockY[b] - 10, `${fmt(first.date)} – ${fmt(last.date)}`, {
+        size: 12, tracking: 1, fill: sc.textFaint,
+      }))
+    }
+  }
 
   // Cells grouped by intensity: five <g> elements instead of 365 <rect>.
   for (let lv = 0; lv <= 4; lv++) {
@@ -114,8 +129,10 @@ async function render(scheme, layout) {
       if (level(d.count) !== lv) return
       const week = Math.floor(i / 7)
       const weekday = i % 7
+      const block = Math.floor(week / split)
+      const col = week - block * split
       uses.push(
-        `<use href="#acell" x="${(gridX + week * (cell + gap)).toFixed(1)}" y="${(gridY + weekday * (cell + gap)).toFixed(1)}"/>`,
+        `<use href="#acell" x="${(gridX + col * (cell + gap)).toFixed(1)}" y="${(blockY[block] + weekday * (cell + gap)).toFixed(1)}"/>`,
       )
     })
     if (!uses.length) continue
@@ -135,20 +152,20 @@ async function render(scheme, layout) {
   }))
 
   // legend
-  const legendY = h - (mobile ? 30 : 30)
-  const step = mobile ? 16 : 18
-  const legendX = w - pad - step * 5 - (mobile ? 44 : 38)
+  const legendY = h - (mobile ? 34 : 30)
+  const step = mobile ? 17 : 18
+  const legendX = w - pad - step * 5 - (mobile ? 46 : 38)
   a.node(label(legendX - 12, legendY + 6, 'LESS', {
-    size: mobile ? 16 : 11, tracking: 1, fill: sc.textFaint, anchor: 'end',
+    size: mobile ? 13 : 11, tracking: 1, fill: sc.textFaint, anchor: 'end',
   }))
   for (let i = 0; i < 5; i++) {
-    a.node(`<rect x="${legendX + i * step}" y="${legendY - 3}" width="${mobile ? 10 : 11}" height="${mobile ? 10 : 11}" rx="2" fill="${RAMPS[scheme][i]}"/>`)
+    a.node(`<rect x="${legendX + i * step}" y="${legendY - (mobile ? 4 : 3)}" width="${mobile ? 12 : 11}" height="${mobile ? 12 : 11}" rx="2" fill="${RAMPS[scheme][i]}"/>`)
   }
   a.node(label(legendX + 5 * step + 8, legendY + 6, 'MORE', {
-    size: mobile ? 16 : 11, tracking: 1, fill: sc.textFaint,
+    size: mobile ? 13 : 11, tracking: 1, fill: sc.textFaint,
   }))
 
-  a.node(bracketFrame(w - pad - 30, h - 26, 30, 16, sc.borderStrong, { len: 6, opacity: 0.4 }))
+  if (!mobile) a.node(bracketFrame(w - pad - 30, h - 26, 30, 16, sc.borderStrong, { len: 6, opacity: 0.4 }))
   a.node(grain(sc, w, h))
   a.node(`</g>`)
   await a.commit()

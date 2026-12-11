@@ -27,8 +27,6 @@ I'm Adam, a Mechanical Engineering student at Penn State (class of 2029). I buil
 
 ## Selected work
 
-### NosoGraph
-
 <p align="center">
   <a href="https://github.com/AdamEddahmouni/nosograph">
     <picture>
@@ -40,12 +38,10 @@ I'm Adam, a Mechanical Engineering student at Penn State (class of 2029). I buil
   </a>
 </p>
 
-Connects disease records from MONDO, HPO, PubMed, ClinicalTrials.gov, Open Targets, and GWAS sources to typed claims, and keeps each claim's evidence direction (supports, contradicts, or inconclusive) and source. Missing data stays `unknown` instead of being filled in. The public alpha documents 25 pipeline adapters and a 3,334-test offline suite.
+Links disease records from MONDO, HPO, PubMed, ClinicalTrials.gov, Open Targets, and GWAS to typed claims, keeping each claim's evidence direction and source. Missing data stays `unknown`. The public alpha has 25 pipeline adapters and a 3,334-test offline suite.
 
 `Python` · `Research software` · `v0.3.0 public alpha`  
 [Explore repository](https://github.com/AdamEddahmouni/nosograph) · [Documentation](https://adameddahmouni.github.io/nosograph/) · [Research DOI](https://doi.org/10.5281/zenodo.22055279)
-
-### Agent-Ready
 
 <p align="center">
   <a href="https://github.com/AdamEddahmouni/agent-ready">
@@ -58,12 +54,10 @@ Connects disease records from MONDO, HPO, PubMed, ClinicalTrials.gov, Open Targe
   </a>
 </p>
 
-A `package.json` for AI coding agents. One schema-validated `agent-ready.yaml` declares allowed commands and protected paths, then generates AGENTS.md, CLAUDE.md, `.cursorrules`, and Copilot and Gemini instructions from it. The project documents 15 CLI commands and 1,162 automated tests.
+A `package.json` for AI coding agents: one schema-validated `agent-ready.yaml` declares allowed commands and protected paths, then generates AGENTS.md, CLAUDE.md, `.cursorrules`, and Copilot and Gemini instructions. It documents 15 CLI commands and 1,162 automated tests.
 
 `TypeScript` · `Developer tooling` · `5 agent adapters`  
 [Explore repository](https://github.com/AdamEddahmouni/agent-ready)
-
-### Short Squeeze Screener
 
 <p align="center">
   <a href="https://github.com/AdamEddahmouni/short-squeeze-screener-internship">
@@ -76,12 +70,10 @@ A `package.json` for AI coding agents. One schema-validated `agent-ready.yaml` d
   </a>
 </p>
 
-Ranks possible short-squeeze candidates from structured market data, with data-quality checks on every run. It runs locally and read-only, and a frozen demo mode makes runs repeatable. It does not place orders or claim predictive accuracy.
+Ranks possible short-squeeze candidates from structured market data, with data-quality checks on every run. It runs locally and read-only, repeats exactly in frozen demo mode, places no orders, and makes no claim of predictive accuracy.
 
 `Python 3.12` · `Quantitative research` · `FROZEN_DEMO`  
 [Explore repository](https://github.com/AdamEddahmouni/short-squeeze-screener-internship) · [Getting started](https://github.com/AdamEddahmouni/short-squeeze-screener-internship/blob/main/short-squeeze-core/docs/getting-started.md)
-
-### Integrated Market Platform
 
 <p align="center">
   <a href="https://github.com/AdamEddahmouni/Integrated-Market-Platform">
@@ -94,14 +86,14 @@ Ranks possible short-squeeze candidates from structured market data, with data-q
   </a>
 </p>
 
-A local research workstation that connects screening, order-flow analysis, and short-squeeze research to evidence-checked decisions and simulated execution. Every paper decision records its inputs, checks, and fill assumptions so it can be replayed.
+A local research workstation linking screening, order-flow analysis, and short-squeeze research to evidence-checked, simulated paper decisions. Each decision records its inputs, checks, and fill assumptions so it can be replayed.
 
 `Python` · `TypeScript` · `Simulated execution only`  
 [Explore repository](https://github.com/AdamEddahmouni/Integrated-Market-Platform) · [Website](https://adameddahmouni.github.io/Integrated-Market-Platform/)
 
 ## Engineering evidence
 
-NosoGraph's research pipeline preserves the chain from source records to validated claims, evidence direction, and source snapshots. Supporting, contradictory, inconclusive, and unasserted evidence remain distinct rather than collapsing into a single verdict.
+NosoGraph keeps the chain from source records to validated claims, evidence direction, and source snapshots. Supporting, contradictory, inconclusive, and unasserted evidence stay distinct instead of collapsing into one verdict.
 
 <picture>
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./assets/evidence/pipeline-mobile-dark.svg">
@@ -112,7 +104,7 @@ NosoGraph's research pipeline preserves the chain from source records to validat
 </picture>
 
 <details>
-<summary><strong>Real capture: the public Evidence Explorer</strong></summary>
+<summary><strong>Real capture and source links</strong></summary>
 
 <br>
 
@@ -122,9 +114,9 @@ NosoGraph's research pipeline preserves the chain from source records to validat
 
 <sub>Interface capture published in the public NosoGraph repository. Research software, not clinical guidance, and not a hosted demo.</sub>
 
-</details>
-
 The work is inspectable in the repositories: [NosoGraph's evidence model](https://github.com/AdamEddahmouni/nosograph/blob/master/docs/architecture/evidence-model.md), [Agent-Ready's CLI reference](https://github.com/AdamEddahmouni/agent-ready/blob/main/docs/specification/cli-reference.md) and [recorded adapter outputs](https://github.com/AdamEddahmouni/agent-ready/tree/main/compatibility/adapter-output/v2), and the [screener's CLI documentation](https://github.com/AdamEddahmouni/short-squeeze-screener-internship/blob/main/short-squeeze-core/docs/CLI.md).
+
+</details>
 
 ## Skills and stack
 

@@ -213,13 +213,15 @@ if (!bad) pass('no unverified sample data, private links or badge services')
 // 7. structure ---------------------------------------------------------------
 console.log('\nstructure')
 const h2 = [...readme.matchAll(/^##\s+(.*)$/gm)].map((m) => m[1])
-const h3 = [...readme.matchAll(/^###\s+(.*)$/gm)].map((m) => m[1])
+// Each featured project is a linked card whose artwork carries its title, so
+// projects are counted by their cards rather than by repeated h3 headings.
+const cards = [...new Set([...readme.matchAll(/gallery\/([a-z-]+)-desktop-dark\.webp/g)].map((m) => m[1]))]
 if (h2.length < 6) fail(`only ${h2.length} h2 sections; expected a complete profile`)
 else pass(`${h2.length} sections: ${h2.join(' · ')}`)
 if (!h2.includes('What I build')) fail('missing the "What I build" section')
 if (!h2.includes('Selected work')) fail('missing the "Selected work" section')
-if (h3.length < 4) fail(`only ${h3.length} featured projects`)
-else pass(`${h3.length} featured projects`)
+if (cards.length < 4) fail(`only ${cards.length} featured projects`)
+else pass(`${cards.length} featured projects: ${cards.join(' · ')}`)
 const email = readme.match(/mailto:([^)"\s]+)/)
 if (!email) fail('no contact email')
 else pass(`contact email present (${email[1].replace(/(.).*(@.*)/, '$1…$2')})`)
