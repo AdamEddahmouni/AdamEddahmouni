@@ -86,7 +86,7 @@ for (const d of counted) {
 const STATS = [
   ['ACTIVE DAYS', String(activeDays.length)],
   ['LONGEST STREAK', `${streak} DAYS`],
-  ['BUSIEST DAY', `${busiest.count} · ${MONTHS[busiest.date.getUTCMonth()]} ${busiest.date.getUTCDate()}`],
+  ['BUSIEST DAY', `${MONTHS[busiest.date.getUTCMonth()]} ${busiest.date.getUTCDate()} · ${busiest.count} COMMITS`],
 ]
 
 const level = (count) => {
