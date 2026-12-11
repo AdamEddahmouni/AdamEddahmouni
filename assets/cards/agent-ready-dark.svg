@@ -54,8 +54,8 @@
 <rect x="428" y="191" width="75" height="19" rx="6" fill="#1c2430" stroke="#2a313c"/>
 <text x="465.5" y="204" style="font:500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#9aa7b4" text-anchor="middle">JSON Schema</text>
 <rect x="509" y="191" width="97" height="19" rx="6" fill="#1c2430" stroke="#2a313c"/>
-<text x="557.5" y="204" style="font:500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#9aa7b4" text-anchor="middle">10 CLI commands</text>
-<text x="26" y="262" style="font:700 15px 'Space Grotesk', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-variant-numeric:tabular-nums" fill="#e6edf3">10</text>
+<text x="557.5" y="204" style="font:500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#9aa7b4" text-anchor="middle">15 CLI commands</text>
+<text x="26" y="262" style="font:700 15px 'Space Grotesk', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-variant-numeric:tabular-nums" fill="#e6edf3">15</text>
 <text x="26" y="276" style="font:500 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0">CLI commands</text>
 <text x="126" y="262" style="font:700 15px 'Space Grotesk', ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;font-variant-numeric:tabular-nums" fill="#e6edf3">5</text>
 <text x="126" y="276" style="font:500 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0">adapters</text>
@@ -63,7 +63,7 @@
 <text x="226" y="276" style="font:500 8.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0">LLM calls</text>
 <line x1="352" y1="234" x2="614" y2="234" stroke="#2a313c"/>
 <text x="352" y="254" style="font:500 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0">Apache-2.0 · TypeScript</text>
-<text x="614" y="254" style="font:500 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0" text-anchor="end">1★ · 2026-08-05</text>
+<text x="614" y="254" style="font:500 9.5px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0" text-anchor="end">1★ · 2026-12-08</text>
 <text x="352" y="272" style="font:500 9px 'JetBrains Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" fill="#8492a0" opacity=".8">research use only</text>
 <rect width="100%" height="100%" filter="url(#grainF)" opacity="0.028" style="mix-blend-mode:overlay"/>
 </svg>

@@ -1,13 +1,13 @@
 {
-  "generated": "2026-11-08",
+  "generated": "2026-12-09",
   "repos": {
     "nosograph": {
       "stars": 1,
-      "forks": 1,
+      "forks": 2,
       "license": "Apache-2.0",
       "language": "Python",
-      "lastCommit": "2026-11-02",
-      "pushedAt": "2026-11-06",
+      "lastCommit": "2026-12-07",
+      "pushedAt": "2026-12-08",
       "defaultBranch": "master"
     },
     "agent-ready": {
@@ -15,8 +15,8 @@
       "forks": 0,
       "license": "Apache-2.0",
       "language": "TypeScript",
-      "lastCommit": "2026-08-05",
-      "pushedAt": "2026-10-28",
+      "lastCommit": "2026-12-08",
+      "pushedAt": "2026-12-08",
       "defaultBranch": "main"
     },
     "short-squeeze-screener-internship": {
@@ -25,55 +25,69 @@
       "license": "MIT",
       "language": "Python",
       "lastCommit": "2026-09-05",
-      "pushedAt": "2026-09-09",
+      "pushedAt": "2026-11-29",
+      "defaultBranch": "main"
+    },
+    "integrated-market-platform": {
+      "stars": 0,
+      "forks": 0,
+      "license": "Apache-2.0",
+      "language": "Python",
+      "lastCommit": "2026-11-30",
+      "pushedAt": "2026-11-30",
       "defaultBranch": "main"
     }
   },
   "account": {
-    "followers": 1,
-    "publicRepos": 5,
+    "followers": 3,
+    "publicRepos": 11,
     "location": "Pennsylvania, United States",
     "bio": "Full-stack and quantitative systems developer exploring AI-driven tooling, fintech, and applied software engineering // Penn State Student"
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 57766423,
-      "pct": null
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 637780,
+      "bytes": 58790952,
       "pct": null
     },
     {
       "name": "TypeScript",
-      "bytes": 571306,
+      "bytes": 1958879,
+      "pct": null
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 727128,
       "pct": null
     },
     {
       "name": "HTML",
-      "bytes": 379869,
+      "bytes": 409581,
       "pct": null
     },
     {
       "name": "CSS",
-      "bytes": 229935,
+      "bytes": 255569,
       "pct": null
     },
     {
       "name": "Makefile",
-      "bytes": 41094,
+      "bytes": 41711,
+      "pct": null
+    },
+    {
+      "name": "PowerShell",
+      "bytes": 15346,
       "pct": null
     },
     {
       "name": "Dockerfile",
-      "bytes": 5359,
+      "bytes": 5565,
       "pct": null
     },
     {
       "name": "Shell",
-      "bytes": 211,
+      "bytes": 1396,
       "pct": null
     },
     {
@@ -87,11 +101,6 @@
       "pct": null
     },
     {
-      "name": "PowerShell",
-      "bytes": 12650,
-      "pct": null
-    },
-    {
       "name": "status",
       "bytes": "0404",
       "pct": null
@@ -99,9 +108,20 @@
   ],
   "activity": {
     "byDay": {
-      "2026-11-02": 1,
-      "2026-10-31": 2,
+      "2026-12-07": 99,
+      "2026-12-06": 16,
+      "2026-12-05": 15,
+      "2026-12-01": 11,
+      "2026-11-30": 7,
+      "2026-11-09": 1,
+      "2026-11-06": 1,
+      "2026-11-04": 2,
+      "2026-11-03": 21,
+      "2026-11-02": 15,
+      "2026-11-01": 4,
+      "2026-10-31": 33,
       "2026-10-05": 4,
+      "2026-09-29": 15,
       "2026-09-28": 6,
       "2026-09-14": 10,
       "2026-09-13": 30,
@@ -127,9 +147,10 @@
       "2026-08-07": 10,
       "2026-08-05": 5,
       "2026-07-26": 22,
-      "2026-07-25": 30,
-      "2026-07-20": 2,
-      "2026-07-19": 2,
+      "2026-07-25": 3,
+      "2026-12-08": 7,
+      "2026-11-20": 8,
+      "2026-11-17": 15,
       "2026-07-30": 1,
       "2026-07-29": 2,
       "2026-07-12": 9,
@@ -145,6 +166,6 @@
       "2026-07-31": 1,
       "2026-07-27": 34
     },
-    "total": 451
+    "total": 687
   }
 }

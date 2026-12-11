@@ -20,7 +20,7 @@ const H = 300
 const ORDER = [
   'nosograph',
   'agent-ready',
-  'market-trading-platform',
+  'integrated-market-platform',
   'short-squeeze-screener-internship',
 ]
 
