@@ -31,6 +31,19 @@ I build open-source research software, developer tooling, and market-data system
 
 ## Selected work
 
+### Journey
+
+<p align="center">
+  <a href="https://github.com/AdamEddahmouni/Journey">
+    <img width="480" src="https://raw.githubusercontent.com/AdamEddahmouni/Journey/main/brand/frames/studio.png" alt="Journey Studio: a directed product demo recorded from a real running website.">
+  </a>
+</p>
+
+A local-first presentation engine that turns a real running website into a directed, repeatable product demo video. Record a browser walkthrough once, save the steps, and replay it when the UI changes instead of re-recording by hand. Deterministic planning needs no AI model; exports MP4/WebM/GIF plus a reusable project file.
+
+`TypeScript` · `Developer tooling` · `v0.3.0` · `Apache-2.0`  
+[Explore repository](https://github.com/AdamEddahmouni/Journey) · [Website](https://adameddahmouni.github.io/Journey/)
+
 ### NosoGraph
 
 <p align="center">
@@ -66,6 +79,19 @@ A deterministic repository contract for AI coding agents: one validated schema f
 
 `TypeScript` · `Developer tooling` · `5 agent adapters`  
 [Explore repository](https://github.com/AdamEddahmouni/agent-ready)
+
+### Tempo
+
+<p align="center">
+  <a href="https://github.com/AdamEddahmouni/tempo">
+    <img width="480" src="https://raw.githubusercontent.com/AdamEddahmouni/tempo/main/frontend/verification/w6-v2/after/03-decision-desktop.png" alt="Tempo Decision workspace: a ranked recommendation with evidence, policy checks and a simulated approval bar.">
+  </a>
+</p>
+
+Adaptive deal intelligence for creator–brand partnerships, built for OVO Hack 48. Tempo rebuilds a stalled sponsorship deal from its messy record, diagnoses the real blocker with word-for-word evidence, and recommends the next move inside the agency's commercial and safety rules. A person approves every action; nothing is sent on their behalf.
+
+`Python` · `Hackathon prototype` · `Human-reviewed`  
+[Explore repository](https://github.com/AdamEddahmouni/tempo)
 
 ### Short Squeeze Screener
 
